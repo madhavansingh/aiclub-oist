@@ -66,7 +66,7 @@ const blogs = [
 
     "For students and developers, the best approach is to start with a specific use case and compare models on quality, latency, and cost.",
 
-    "A smaller model or hosted API may be more practical for a prototype, while a larger model may make sense when its capabilities justify the infrastructure.",
+    "A smaller model or hosted API may be more practical for prototype, while a larger model may make sense when its capabilities justify the infrastructure.",
 
     "🔐 What Should Developers Keep in Mind?",
 
