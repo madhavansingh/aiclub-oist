@@ -94,6 +94,56 @@ const blogs = [
 
   ],
 },
+{
+  slug: "beyond-chatbots-autonomous-research-agents-interactive-world-models",
+  title: "Beyond Chatbots: How Autonomous Research Agents and Interactive World Models Are Redefining AI in Late 2026",
+  date: "2026-11-28",
+  author: "AI Club, OIST",
+  tags: [
+    "AI",
+    "Autonomous Agents",
+    "Agentic AI",
+    "World Models",
+    "Robotics",
+    "Cybersecurity",
+    "Generative AI"
+  ],
+  excerpt: "AI is moving beyond chatbots. Discover how autonomous research agents, interactive world models, and defensive AI are reshaping the future of technology.",
+  cover: "/blog/ai-blog-cover.png",
+  content: [
+    "💡 AI CLUB OIST",
+    "Explore. Build. Innovate.",
+    "If you thought artificial intelligence peaked with clever chatbots, the final quarter of 2026 has a wake-up call for you.",
+    "Across research labs and developer communities, the conversation has rapidly shifted from models that merely answer questions to systems that reason, act, and simulate entire realities.",
+    "For our AI club, there has never been a more exciting—or urgent—time to get hands-on with what is unfolding right now.",
+
+    "The Rise of Autonomous Research Agents",
+    "The biggest headline shaking up the developer ecosystem this month is the leap in autonomous agent capabilities.",
+    "Newly released research data reveals that AI agents can now independently execute nearly half of complex, multi-hour research and engineering tasks—double their success rate from just earlier this year.",
+    "Instead of requiring constant human hand-holding, modern agentic workflows plan multi-step strategies, navigate live web environments, debug code, and verify their own outputs.",
+    "For student builders and club members, this changes how we approach hackathons and side projects. You are no longer just writing prompts; you are architecting agentic systems.",
+    "Specialized, lightweight models—like the ultra-efficient Claude Haiku 5.5 or local open-weight models—can collaborate alongside heavyweights like Gemini 4 and GPT-6 to solve end-to-end engineering problems.",
+
+    "Interactive World Models: AI Learns Physics",
+    "While text and code agents dominate productivity, a quieter revolution is happening in spatial intelligence.",
+    "Google DeepMind’s recent unveiling of Genie 4 marks a milestone in interactive world models. Unlike traditional video generators that simply stitch pixels together, world models understand cause, effect, and physics.",
+    "Users can steer dynamic, playable 3D environments in real time using natural language.",
+    "Why does this matter to our club? Because world models serve as infinite, zero-risk training grounds for robotics and embodied AI.",
+    "Before a physical robot ever enters a lab or a factory floor, it can now practice millions of edge cases inside an AI-generated simulation that obeys real-world mechanics.",
+
+    "Cybersecurity and Trust Take Center Stage",
+    "With greater autonomy comes higher stakes.",
+    "In early November, OpenAI began rolling out GPT-6 Cyber specifically to vetted security defenders, mirroring Google’s security-focused releases.",
+    "At the same time, cross-industry adoption of tools like SynthID Detector is making cryptographic watermarking standard across AI-generated audio, video, and text.",
+    "Safety, alignment, and defensive AI are no longer afterthoughts—they are the fastest-growing career tracks in tech.",
+
+    "What This Means for Our Club",
+    "This semester, we are moving past basic API wrappers.",
+    "Whether you want to build multi-agent research assistants, experiment with privacy-first local embeddings, or explore simulated physics environments, the tools are faster, cheaper, and more accessible than ever.",
+    "Join us at our next club meetup to dissect these breakthroughs live, test out new agent frameworks, and kick off our winter build sprint.",
+    "The frontier isn't waiting—let's build what's next."
+  ],
+},
   {
   slug: "openai-introduces-dots-always-on-ai-agents",
   title: "OpenAI Introduces Dots: Always-On AI Agents",
