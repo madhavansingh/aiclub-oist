@@ -6,6 +6,95 @@ const blogs = [
 
 
   {
+  slug: "meta-muse-spark-open-open-weight-ai-model",
+  title: "Muse Spark Open: Meta’s New Open-Weight AI Model",
+  date: "2026-11-28",
+  author: "AI Club, OIST",
+  tags: ["AI", "Meta", "Open-Weight Models", "AI Agents", "Multimodal AI"],
+  excerpt:
+    "Meta's Muse Spark Open brings together agentic coding, multimodal understanding, and a massive mixture-of-experts architecture, highlighting the next step in AI development.",
+  cover: "/blog/ai-blog-cover.png",
+  content: [
+
+    "🚀 Muse Spark Open: Meta’s New Open-Weight AI Model",
+
+    "A model built for coding, multimodal understanding, and AI agents that can work through complex tasks.",
+
+    "🧠 AI Is Moving Beyond Chat",
+
+    "AI is no longer just about generating answers. A growing focus is on systems that can use tools, work through multiple steps, and help complete real tasks.",
+
+    "These systems are often called AI agents.",
+
+    "In software development, for example, an agent may inspect a codebase, identify a problem, suggest a fix, and help test the change.",
+
+    "Meta’s Muse Spark Open is designed with this direction in mind. It is an open-weight model focused on agentic coding — work that can involve reading code, debugging, and calling tools.",
+
+    "Its multimodal inputs also allow it to process text alongside images, audio, and video.",
+
+    "⚙️ What Makes It Different?",
+
+    "Muse Spark Open is described as a mixture-of-experts (MoE) model with around 816 billion total parameters and about 42 billion active per token.",
+
+    "In an MoE design, a routing mechanism selects a subset of specialist components for each token rather than activating every expert at once.",
+
+    "The model also supports a context window of up to one million tokens, giving it room to handle large amounts of information in a single interaction.",
+
+    "That scale is impressive, but bigger does not automatically mean better for every use case.",
+
+    "Real-world usefulness depends on accuracy, speed, cost, and how reliably the model completes the task it is given.",
+
+    "💻 Why Agentic Coding Matters",
+
+    "A coding agent needs more than the ability to write a snippet.",
+
+    "It may have to understand several files, choose a tool, interpret test results, and revise its approach when something fails.",
+
+    "Muse Spark Open is built to support this kind of multi-step workflow, making tool use an important part of its intended role.",
+
+    "The model’s multimodal capabilities add another dimension: developers can work with screenshots, voice notes, or screen recordings alongside code.",
+
+    "This could be useful when debugging visual issues or understanding a problem described through different types of input.",
+
+    "🖥️ The Trade-Off: Computing Power",
+
+    "A model this large requires substantial memory and specialized hardware to run at full size.",
+
+    "Meta’s technical guide describes different checkpoint formats and deployment approaches, including setups for high-end GPUs and quantized versions intended to reduce memory requirements.",
+
+    "Even with quantization, local deployment is not necessarily practical on an ordinary laptop.",
+
+    "For students and developers, the best approach is to start with a specific use case and compare models on quality, latency, and cost.",
+
+    "A smaller model or hosted API may be more practical for a prototype, while a larger model may make sense when its capabilities justify the infrastructure.",
+
+    "🔐 What Should Developers Keep in Mind?",
+
+    "Open weights can give developers more flexibility to experiment and deploy models, but they do not remove every restriction.",
+
+    "Always review the model license, protect credentials, limit the tools an agent can access, and keep a human involved before consequential actions are applied to real systems.",
+
+    "🌐 The Bigger Picture",
+
+    "Muse Spark Open reflects a broader shift toward AI systems that can work with tools and handle longer, more complex tasks.",
+
+    "For the developer community, the opportunity is exciting: more room to experiment with coding agents and multimodal applications.",
+
+    "The challenge is choosing the right model and building around it responsibly.",
+
+    "The takeaway: don’t judge an AI model by parameter count alone. Test what it can do, understand what it costs to run, and make sure it fits your project’s needs.",
+
+    "💡 AI CLUB OIST",
+
+    "Explore. Build. Innovate.",
+
+    "Source: Hugging Face — “Welcome Muse Spark Open: open-weight frontier multimodal mixture-of-experts model from Meta.”",
+
+    "This article summarizes the model and its stated capabilities; technical details and deployment guidance are based on the linked Hugging Face article.",
+
+  ],
+},
+  {
   slug: "openai-introduces-dots-always-on-ai-agents",
   title: "OpenAI Introduces Dots: Always-On AI Agents",
   date: "2026-10-05",
