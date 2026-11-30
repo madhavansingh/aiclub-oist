@@ -6,6 +6,57 @@ const blogs = [
 
 
   {
+  slug: "beyond-chatbots-how-november-2026-changed-ai-forever",
+  title: "Beyond Chatbots: How November 2026 Changed AI Forever",
+  date: "2026-11-30",
+  author: "AI Club, OIST",
+  tags: [
+    "AI",
+    "AIML",
+    "Multi-Agent Systems",
+    "Mathematics",
+    "Cryptography",
+    "World Models",
+    "Open-Weight Models",
+    "Agentic AI"
+  ],
+  excerpt: "November 2026 marked a shift in AI—from passive assistants to scientific collaborators, coordinated agent teams, and interactive world-builders. Discover what these breakthroughs mean for the next generation of AI builders.",
+  cover: "/blog/ai-blog-cover.png",
+  content: [
+    "💡 AI CLUB OIST",
+    "Explore. Build. Innovate.",
+    "If you thought artificial intelligence was just about faster text generation or prettier images, November 2026 just rewrote the rules.",
+    "Over the past few weeks, the AI landscape shifted from passive assistants to frontier scientific collaborators, interactive world-builders, and hyper-efficient agent teams.",
+    "For our AIML Club community, this isn’t just tech news—it’s a blueprint for what we should be building next.",
+
+    "1. AI Enters Frontier Mathematics and Cryptography",
+    "The biggest shockwave this month wasn't a consumer app—it was pure theory.",
+    "Using Anthropic’s Claude, mathematician Levent Alpöge completed a formal Lean-verified proof of the Riemann Hypothesis, a century-old puzzle at the heart of number theory.",
+    "Days later, Axiom Math extended the breakthrough to the Extended Riemann Hypothesis.",
+    "Because prime number theory underpins modern encryption, cybersecurity experts are now urgently debating whether AI is close to finding shortcuts around RSA encryption.",
+    "The takeaway? AI has graduated from summarizing research papers to actively discovering new theorems.",
+
+    "2. The Rise of Coordinated Multi-Agent Systems",
+    "November’s major model drops focused heavily on orchestration and specialization rather than one-size-fits-all chatbots.",
+    "Google’s Gemini 4 Lineup",
+    "Alongside Gemini 4 Carbon and the ultra-fast Gemini 4 Hydrogen, Google introduced Gemini 4 Neon, a model specifically engineered to coordinate Hydrogen subagents across complex workflows.",
+    "OpenAI’s GPT-6.2 Series",
+    "The new GPT-6.2 Astra and GPT-6.2 Sol split the workload between heavy-duty reasoning and rapid daily execution.",
+    "Autonomous Research",
+    "Frameworks like AIRA-dojo proved that equipping agents with the right execution tools matters far more than prompt engineering, allowing AI to run machine learning experiments independently.",
+
+    "3. Real-Time Physics and Student-Friendly Open Weights",
+    "Spatial AI also took a massive leap with Google’s general release of Genie 4, capable of generating real-time, interactive 3D environments with consistent physics.",
+    "Meanwhile, for student developers watching their API credits, open-weight innovation exploded.",
+    "Releases like Sarvam-105B, Inkling 2 Mini, and ultra-cheap inference models such as Tencent’s Hy4 Flash—costing fractions of a dollar per million tokens—mean you no longer need a massive cloud budget to run multi-agent pipelines.",
+
+    "What’s Next for Our Club?",
+    "Stop building simple wrappers.",
+    "Pick an open-weight model, hook it up to real tools, and start experimenting with multi-agent workflows—because the era of autonomous discovery is officially here."
+  ],
+},
+
+  {
   slug: "meta-muse-spark-open-open-weight-ai-model",
   title: "Muse Spark Open: Meta’s New Open-Weight AI Model",
   date: "2026-11-28",
