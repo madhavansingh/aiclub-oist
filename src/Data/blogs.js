@@ -4,6 +4,46 @@
 
 const blogs = [
 
+  {
+  slug: "gates-and-lawmakers-sound-the-alarm-on-ai-cyberattacks",
+  title: "Gates and Lawmakers Sound the Alarm on AI Cyberattacks",
+  date: "2026-12-15",
+  author: "AI Club, OIST",
+  tags: [
+    "AI",
+    "Cybersecurity",
+    "AI Safety",
+    "Cyberattacks",
+    "Critical Infrastructure",
+    "AI Regulation"
+  ],
+  excerpt: "Bill Gates and U.S. lawmakers are warning that AI-powered cyberattacks could become a recurring threat, putting businesses, hospitals, utilities, and critical infrastructure at risk.",
+  cover: "/blog/ai-blog-cover.png",
+  content: [
+    "💡 AI CLUB OIST",
+    "Explore. Build. Innovate.",
+
+    "Gates and Lawmakers Sound the Alarm",
+    "In an interview airing Dec. 11 on CNBC, Microsoft co-founder Bill Gates predicted that AI-powered cyberattacks will happen every week over the next year and could cause businesses to lose data or shut down.",
+    "Gates, who urged Congress to regulate advanced models, said rewriting vulnerable digital systems could take five years and argued that a \"laissez-faire, cheerleading, no regulation\" stance is untenable.",
+
+    "Congressional Panel Warns of Critical Infrastructure Risks",
+    "On Dec. 10, witnesses told the House Homeland Security Subcommittee on Cybersecurity and Infrastructure Protection that U.S. hospitals, local governments, and utilities remain vulnerable to crippling AI attacks.",
+    "Subcommittee Chairman Rep. Andy Ogles said the nation is unprepared for a major AI cyber incident and warned it is \"more likely than not\" that Americans will feel one in the coming year at banks, gas pumps, or water taps.",
+    "Dragos CEO Rob Lee testified that AI lowers barriers for targeting physical infrastructure and urged greater federal aid for underfunded utilities.",
+
+    "Why This Matters",
+    "As AI capabilities advance, cybersecurity threats are becoming more accessible and potentially more disruptive.",
+    "Businesses and public institutions need stronger security practices, better infrastructure protection, and trained cybersecurity professionals.",
+    "The discussion also highlights the growing importance of responsible AI development, effective regulation, and collaboration between governments and the technology industry.",
+
+    "Sources",
+    "[1] CNBC – Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates: https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+    "[2] News From The States – US at risk of crippling AI attacks, congressional panel told: https://www.newsfromthestates.com/article/us-risk-crippling-ai-attacks-congressional-panel-told",
+    "[3] House Homeland Security Committee – Subcommittee Chairman Ogles Opens Hearing on AI Threats, Encryption Risks, and Major IT Failures: https://homeland.house.gov/2026/12/10/we-are-not-ready-today-but-we-can-be-subcommittee-chairman-ogles-opens-hearing-on-ai-threats-encryption-risks-and-major-it-failures/"
+  ],
+},
+
 
   {
   slug: "beyond-chatbots-how-november-2026-changed-ai-forever",
